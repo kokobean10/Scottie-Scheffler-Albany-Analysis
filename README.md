@@ -9,7 +9,7 @@ As a Business Analytics graduate from the University of North Texas, I developed
 
 ## Power BI Dashboard
 
-![Albany Golf Club Performance Dashboard](dashboard.png)
+![Albany Golf Club Performance Dashboard](Dashboard.png)
 
 ## Research Questions
 
